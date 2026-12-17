@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mugilpg.github.io/qa-academy/sitemap.xml
